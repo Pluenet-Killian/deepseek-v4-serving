@@ -1,0 +1,4 @@
+runtime,model,min_version,recommended_version,status,key_flag,notes
+vLLM,DeepSeek-V4,0.22.0,0.23.0,stable,,"0.22.0 adds the fused MoE NVFP4 path (fidelity floor); 0.23.0 adds the TRTLLM-gen attention kernel and EPLB for the Mega-MoE. Day-0 support existed in April 2026 but pre-0.22 is not fidelity-safe."
+SGLang,DeepSeek-V4,0.5.12.post1,0.5.12.post1,stable,SGLANG_OPT_USE_COMPRESSOR_V2=1,"Plain 0.5.12 has a silent accuracy regression on V4; .post1 fixes it (PR #25646). The flag lifts GSM8K 0.825 -> 0.960."
+TensorRT-LLM,DeepSeek-V4,1.3.0rc15,,release-candidate,,"No stable 1.3.0 GA as of mid-2026; support is in rc15 and later. Expect API churn between rcs."
